@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: OpenGateway documentation
+    url: https://opengateway.ai/docs
+    about: Endpoint references, guides, and error codes for the live API.
+  - name: Model catalog
+    url: https://opengateway.ai/models
+    about: Current model IDs, supported endpoints, and context windows.
+  - name: Account, keys, and access
+    url: https://opengateway.ai/dashboard
+    about: Create and manage API keys, teams, and model access.

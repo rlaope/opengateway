@@ -1,0 +1,57 @@
+name: Model request
+description: A model the catalog should serve, or an endpoint a model should support.
+title: "[model] "
+labels: ["model-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us which model you need and where you need it. The catalog at https://opengateway.ai/models is the current list; check it before filing.
+  - type: input
+    id: model_id
+    attributes:
+      label: Model ID
+      description: The ID you want to send in the `model` field, in creator/model form.
+      placeholder: creator/model
+    validations:
+      required: true
+  - type: input
+    id: maker
+    attributes:
+      label: Model maker
+      description: Who publishes the model.
+      placeholder: OpenAI
+    validations:
+      required: true
+  - type: dropdown
+    id: endpoint
+    attributes:
+      label: Endpoint you need
+      description: How you intend to call the model.
+      options:
+        - Chat Completions (chat_completions)
+        - Responses (responses)
+        - Anthropic Messages (messages)
+        - Embeddings (embeddings)
+        - Image generation (images_generations)
+        - Image edits (images_edits)
+        - Decisions (decisions)
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: What you are building
+      description: The workload, the expected request volume, and why the current catalog models do not fit.
+      placeholder: |
+        Batch classification of support tickets, about 200k requests a day. The current text models work, but we need one that accepts audio transcript metadata.
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Upstream documentation
+      description: A link to the maker's API documentation for this model.
+      placeholder: https://example.com/docs
+    validations:
+      required: false

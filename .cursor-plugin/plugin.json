@@ -1,0 +1,11 @@
+{
+  "name": "opengateway",
+  "version": "0.1.0",
+  "description": "Skills for the OpenGateway API: data-plane request shapes, OpenRouter migration, and decision models",
+  "author": {
+    "name": "Sionic AI",
+    "url": "https://opengateway.ai"
+  },
+  "keywords": ["opengateway", "ai", "llm", "models", "api", "migration", "decisions"],
+  "logo": "assets/opengateway-wordmark.png"
+}

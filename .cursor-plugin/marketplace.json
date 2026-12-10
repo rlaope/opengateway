@@ -1,0 +1,13 @@
+{
+  "name": "opengateway",
+  "owner": {
+    "name": "Sionic AI"
+  },
+  "plugins": [
+    {
+      "name": "opengateway",
+      "source": "./",
+      "description": "Skills for the OpenGateway API"
+    }
+  ]
+}

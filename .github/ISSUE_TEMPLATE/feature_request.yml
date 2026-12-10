@@ -1,0 +1,44 @@
+name: Feature request
+description: A skill, reference, or example that would make an agent use OpenGateway correctly.
+title: "[feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        These skills exist so an agent writes correct requests without guessing. Describe the situation where it currently guesses wrong or has no guidance.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - opengateway-api
+        - opengateway-migrate-from-openrouter
+        - opengateway-decisions
+        - Repository structure, install, or docs
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What an agent gets wrong today
+      description: The task, what the agent did, and what it should have done. Include the request or code snippet if you have one.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would fix it
+      description: The reference section, example, or rule you want added. Sketches are welcome.
+    validations:
+      required: false
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: This needs a new skill rather than a section in an existing one
+          required: false
+        - label: This needs a runnable script (note that this repository ships reference material, not scripts)
+          required: false

@@ -1,0 +1,74 @@
+name: Bug report
+description: Something in these skills is wrong — a wrong field, endpoint, limit, or instruction.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. These skills are reference material for agents, so a wrong field name or endpoint can send many requests the wrong way. Concrete values help more than descriptions.
+  - type: input
+    id: skill
+    attributes:
+      label: Skill and file
+      description: Which skill and file has the problem.
+      placeholder: skills/opengateway-api/references/chat-completions.md
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Quote the incorrect text and say what should be there instead.
+      placeholder: |
+        The reference says max_tokens is required, but the live API accepts max_completion_tokens and treats max_tokens as deprecated.
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model ID
+      description: The model ID used, exactly as sent in the request's `model` field.
+      placeholder: openai/gpt-5-mini
+    validations:
+      required: false
+  - type: input
+    id: request_id
+    attributes:
+      label: Request ID
+      description: The response `id`, or `message_start.message.id` for a stream.
+      placeholder: chatcmpl_example
+    validations:
+      required: false
+  - type: input
+    id: status
+    attributes:
+      label: HTTP status
+      description: The status code returned.
+      placeholder: "400"
+    validations:
+      required: false
+  - type: input
+    id: error_code
+    attributes:
+      label: Error type and code
+      description: The `error.type` and `error.code` from the response body, or the Anthropic `error.type` for /v1/messages.
+      placeholder: invalid_request_error / missing_required_parameter
+    validations:
+      required: false
+  - type: textarea
+    id: request
+    attributes:
+      label: Minimal request
+      description: The smallest request body that shows the problem. Remove your API key and any personal data.
+      render: json
+    validations:
+      required: false
+  - type: textarea
+    id: response
+    attributes:
+      label: Response body
+      description: The response body with secrets removed.
+      render: json
+    validations:
+      required: false

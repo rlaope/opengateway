@@ -51,6 +51,8 @@ Every behavioral claim should come from a real request. Before opening a pull re
 
 If you cannot make a live call, say which claims are unverified in the pull request description. Do not guess.
 
+Step 1 is automated for model IDs. `python3 scripts/check_model_ids.py` finds every `creator/model` string in the README, `skills/`, and `examples/`, and fails if one is missing from `GET /v1/models` or `retired`. Deprecated IDs are reported as warnings; add `--strict` to fail on them too. The same check runs on every pull request and weekly in the `Model IDs` workflow, so a model that leaves the catalog shows up as a failed run.
+
 ## Pull requests
 
 - One topic per pull request.

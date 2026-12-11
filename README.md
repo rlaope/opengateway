@@ -108,6 +108,7 @@ Skills are contextual and load based on the conversation. When a request matches
 |-------|------------|
 | [opengateway-api](skills/opengateway-api/SKILL.md) | Calling the data plane: Chat Completions, Responses, Anthropic Messages, images, streaming, tool calling, prompt caching, model IDs, fallbacks, and error handling |
 | [opengateway-migrate-from-openrouter](skills/opengateway-migrate-from-openrouter/SKILL.md) | Moving an existing OpenRouter integration to OpenGateway: base URL and path changes, model ID differences, unsupported OpenRouter-only features, and what to use instead |
+| [opengateway-ultrafast-eco](skills/opengateway-ultrafast-eco/SKILL.md) | Choosing between UltraFast (`-ultrafast`) and Eco (`-eco`) IDs by who is waiting, sizing per-model concurrency, retrying `429 concurrency_limit_exceeded` and `529 overloaded` with `Retry-After`, and the 256K input-price band |
 | [opengateway-decisions](skills/opengateway-decisions/SKILL.md) | Asking typed questions and getting probabilities back instead of generated text: `noul`, `choice`, and `score` questions, question design, image input with `jev-omni`, and gating thresholds in code |
 
 ## Quickstart
